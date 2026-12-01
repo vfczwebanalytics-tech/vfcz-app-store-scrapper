@@ -1,17 +1,32 @@
 {
   "ratings": {
-    "score": 3.18495,
+    "score": 3.18422,
     "totalRatings": 2,
-    "totalReviews": 2644,
+    "totalReviews": 2649,
     "histogram": {
-      "1": 943,
-      "2": 194,
+      "1": 945,
+      "2": 195,
       "3": 128,
       "4": 189,
-      "5": 1190
+      "5": 1192
     }
   },
   "reviews": [
+    {
+      "id": "14852903639",
+      "userName": "Lichna07",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id221497251",
+      "version": "3.22.0",
+      "score": 5,
+      "title": "Spokojený",
+      "text": "Všechno nejlepší",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-11-30T01:28:30-07:00",
+      "textNormalized": "vsechno nejlepsi",
+      "segments": [
+        "Ine"
+      ]
+    },
     {
       "id": "14837004520",
       "userName": "_PaRa_",
@@ -5449,8 +5464,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 341,
-    "extractedAt": "2026-11-30T16:44:31.186Z",
+    "totalReviewsExtracted": 342,
+    "extractedAt": "2026-12-01T23:39:24.846Z",
     "source": "app-store"
   }
 }
