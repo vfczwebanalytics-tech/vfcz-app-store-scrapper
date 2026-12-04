@@ -1,17 +1,64 @@
 {
   "ratings": {
-    "score": 3.18422,
+    "score": 3.18373,
     "totalRatings": 2,
-    "totalReviews": 2649,
+    "totalReviews": 2656,
     "histogram": {
-      "1": 945,
-      "2": 195,
+      "1": 946,
+      "2": 198,
       "3": 128,
-      "4": 189,
-      "5": 1192
+      "4": 190,
+      "5": 1194
     }
   },
   "reviews": [
+    {
+      "id": "14859482669",
+      "userName": "Vládce prahy",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id1598957609",
+      "version": "3.22.0",
+      "score": 1,
+      "title": "Hrozna aplikace",
+      "text": "Casto nefunguje a kdyz funguje, tak je neprehledna.",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-01T13:20:22-07:00",
+      "textNormalized": "casto nefunguje a kdyz funguje, tak je neprehledna.",
+      "segments": [
+        "UI",
+        "Stabilita",
+        "Spokojenost"
+      ]
+    },
+    {
+      "id": "14858701910",
+      "userName": "13sklamamy",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id1576845100",
+      "version": "3.22.0",
+      "score": 1,
+      "title": "Absolutně nefunkční pomalá aplikace. Zamrzá  a nefunguje . Hruza",
+      "text": "Nestahovat",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-01T09:12:45-07:00",
+      "textNormalized": "nestahovat",
+      "segments": [
+        "Ine"
+      ]
+    },
+    {
+      "id": "14856530403",
+      "userName": "Lucylije",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id489644943",
+      "version": "3.22.0",
+      "score": 2,
+      "title": "Neustálé Aktualizace",
+      "text": "Více aktualizuji než aplikaci používám.",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-11-30T21:03:09-07:00",
+      "textNormalized": "vice aktualizuji nez aplikaci pouzivam.",
+      "segments": [
+        "Ine"
+      ]
+    },
     {
       "id": "14852903639",
       "userName": "Lichna07",
@@ -5464,8 +5511,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 342,
-    "extractedAt": "2026-12-01T23:39:24.846Z",
+    "totalReviewsExtracted": 345,
+    "extractedAt": "2026-12-03T04:47:29.426Z",
     "source": "app-store"
   }
 }
