@@ -1,17 +1,49 @@
 {
   "ratings": {
-    "score": 3.18797,
+    "score": 3.18478,
     "totalRatings": 2,
-    "totalReviews": 2660,
+    "totalReviews": 2668,
     "histogram": {
-      "1": 945,
-      "2": 198,
+      "1": 950,
+      "2": 199,
       "3": 128,
       "4": 190,
-      "5": 1199
+      "5": 1201
     }
   },
   "reviews": [
+    {
+      "id": "14871320954",
+      "userName": "krejciknet",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id1267179821",
+      "version": "3.22.1",
+      "score": 1,
+      "title": "Přihlášení",
+      "text": "Aplikace k ničemu",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-04T08:39:21-07:00",
+      "textNormalized": "aplikace k nicemu",
+      "segments": [
+        "Ine"
+      ]
+    },
+    {
+      "id": "14870663381",
+      "userName": "Tedos8",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id1245048808",
+      "version": "3.22.1",
+      "score": 1,
+      "title": "Odkazy nefungují",
+      "text": "Odkazy v aplikaci nefungují a chatbot vůbec nepomáhá. Když se člověk pokouší využít nabídky nějaké služby tak to nejde, protože se dostanete k nějakému odkazu který nefunguje. Z webu se do aplikace také nedostanete.",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-04T05:40:05-07:00",
+      "textNormalized": "odkazy v aplikaci nefunguji a chatbot vubec nepomaha. kdyz se clovek pokousi vyuzit nabidky nejake sluzby tak to nejde, protoze se dostanete k nejakemu odkazu ktery nefunguje. z webu se do aplikace take nedostanete.",
+      "segments": [
+        "Stabilita",
+        "Obmezene_funkce",
+        "Spokojenost"
+      ]
+    },
     {
       "id": "14859482669",
       "userName": "Vládce prahy",
@@ -5511,8 +5543,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 345,
-    "extractedAt": "2026-12-05T14:08:59.315Z",
+    "totalReviewsExtracted": 347,
+    "extractedAt": "2026-12-06T14:17:07.163Z",
     "source": "app-store"
   }
 }

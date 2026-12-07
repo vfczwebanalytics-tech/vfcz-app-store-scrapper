@@ -1,17 +1,62 @@
 {
   "ratings": {
-    "score": 3.18478,
+    "score": 3.18563,
     "totalRatings": 2,
-    "totalReviews": 2668,
+    "totalReviews": 2672,
     "histogram": {
-      "1": 950,
+      "1": 951,
       "2": 199,
       "3": 128,
-      "4": 190,
-      "5": 1201
+      "4": 191,
+      "5": 1203
     }
   },
   "reviews": [
+    {
+      "id": "14875308667",
+      "userName": "jyhhdhdjsjjd",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id712740587",
+      "version": "3.22.1",
+      "score": 1,
+      "title": "Nebrat",
+      "text": "Aplikace je zoufale pomalá. Na všechno se čeká. Nebaví mě. Jsem po dlouhé době u Vodafonu a jsem otrávený.",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-05T07:35:03-07:00",
+      "textNormalized": "aplikace je zoufale pomala. na vsechno se ceka. nebavi me. jsem po dlouhe dobe u vodafonu a jsem otraveny.",
+      "segments": [
+        "Vykonnost"
+      ]
+    },
+    {
+      "id": "14874661295",
+      "userName": "GroDaniel",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id656069185",
+      "version": "3.22.1",
+      "score": 1,
+      "title": "Šrot",
+      "text": "Aplikace jak kdyby ji programoval sirotek ze slamu někde v Bangladéši, ale ne korporát s miliony a miliony zákazníky po celém světě. Stále se ohlašuje a není moc spolehlivá. Nejhorší na tom je, že se může hodit na určitý požadavky, ale člověk ji používá opravdu s nechuťí.",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-05T04:37:13-07:00",
+      "textNormalized": "aplikace jak kdyby ji programoval sirotek ze slamu nekde v bangladesi, ale ne korporat s miliony a miliony zakazniky po celem svete. stale se ohlasuje a neni moc spolehliva. nejhorsi na tom je, ze se muze hodit na urcity pozadavky, ale clovek ji pouziva opravdu s nechuti.",
+      "segments": [
+        "Obmezene_funkce"
+      ]
+    },
+    {
+      "id": "14874357205",
+      "userName": "DuBilingu",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id1153385459",
+      "version": "3.22.1",
+      "score": 1,
+      "title": "Worst at everything",
+      "text": "Worst customer service, worst internet services. Would never recommend it to anyone, been using it for 4 years",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-05T02:57:33-07:00",
+      "textNormalized": "worst customer service, worst internet services. would never recommend it to anyone, been using it for 4 years",
+      "segments": [
+        "Zakaznicka_podpora"
+      ]
+    },
     {
       "id": "14871320954",
       "userName": "krejciknet",
@@ -5543,8 +5588,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 347,
-    "extractedAt": "2026-12-06T14:17:07.163Z",
+    "totalReviewsExtracted": 350,
+    "extractedAt": "2026-12-07T16:49:16.077Z",
     "source": "app-store"
   }
 }
