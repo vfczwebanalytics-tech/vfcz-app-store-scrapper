@@ -1,17 +1,33 @@
 {
   "ratings": {
-    "score": 3.18563,
+    "score": 3.18437,
     "totalRatings": 2,
-    "totalReviews": 2672,
+    "totalReviews": 2674,
     "histogram": {
-      "1": 951,
-      "2": 199,
+      "1": 952,
+      "2": 200,
       "3": 128,
       "4": 191,
       "5": 1203
     }
   },
   "reviews": [
+    {
+      "id": "14878697239",
+      "userName": "Roman Hloušek",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id1359863598",
+      "version": "3.22.1",
+      "score": 1,
+      "title": "Aktualizace",
+      "text": "Ta původní byla hodně pomalá,ale aspoň přehledná a fungovala. Aplikace po aktualizaci je úplná šílenost. Čas startu aplikace se rovná startu rakety do vesmíru a o funkčnosti,přehlednosti se radši ani nebudu zmiňovat. Poslední hodnoceni mi bylo v rámci pravidel EU smazáno!!!\nOstatně stačí se podívat na další recenze uživatelů. Je až k nevíře,že má aplikace v hodnocení 3,2.\nKdyby to šlo,tak dám 0 hvězdiček!!!",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-06T03:22:17-07:00",
+      "textNormalized": "ta puvodni byla hodne pomala,ale aspon prehledna a fungovala. aplikace po aktualizaci je uplna silenost. cas startu aplikace se rovna startu rakety do vesmiru a o funkcnosti,prehlednosti se radsi ani nebudu zminovat. posledni hodnoceni mi bylo v ramci pravidel eu smazano!!!\nostatne staci se podivat na dalsi recenze uzivatelu. je az k nevire,ze ma aplikace v hodnoceni 3,2.\nkdyby to slo,tak dam 0 hvezdicek!!!",
+      "segments": [
+        "Vykonnost",
+        "UI"
+      ]
+    },
     {
       "id": "14875308667",
       "userName": "jyhhdhdjsjjd",
@@ -5588,8 +5604,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 350,
-    "extractedAt": "2026-12-07T16:49:16.077Z",
+    "totalReviewsExtracted": 351,
+    "extractedAt": "2026-12-08T16:29:22.280Z",
     "source": "app-store"
   }
 }
