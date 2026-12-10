@@ -1,17 +1,64 @@
 {
   "ratings": {
-    "score": 3.18437,
+    "score": 3.18507,
     "totalRatings": 2,
-    "totalReviews": 2674,
+    "totalReviews": 2680,
     "histogram": {
-      "1": 952,
+      "1": 954,
       "2": 200,
       "3": 128,
-      "4": 191,
-      "5": 1203
+      "4": 192,
+      "5": 1206
     }
   },
   "reviews": [
+    {
+      "id": "14885876739",
+      "userName": "Makra237",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id1471948044",
+      "version": "3.22.1",
+      "score": 1,
+      "title": "No celý Vodafone",
+      "text": "Celý měsíc se nemusím přihlašovat, ale když chci zaplatit, najednou jsem odhlášený. Při volání na linku, chtějí 2x různé ověření, to nemám ani v bance. V celku je společnost Vodafone určena pro masochisty 😖",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-07T20:09:19-07:00",
+      "textNormalized": "cely mesic se nemusim prihlasovat, ale kdyz chci zaplatit, najednou jsem odhlaseny. pri volani na linku, chteji 2x ruzne overeni, to nemam ani v bance. v celku je spolecnost vodafone urcena pro masochisty 😖",
+      "segments": [
+        "Prihlaseni",
+        "Platba_a_vyuctovani",
+        "Cena"
+      ]
+    },
+    {
+      "id": "14883652888",
+      "userName": "katagemblerka",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id969782476",
+      "version": "3.22.1",
+      "score": 5,
+      "title": "Ok",
+      "text": "Ok",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-07T07:24:53-07:00",
+      "textNormalized": "ok",
+      "segments": [
+        "Ine"
+      ]
+    },
+    {
+      "id": "14883027920",
+      "userName": "Spasitelko",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id148560387",
+      "version": "3.22.1",
+      "score": 1,
+      "title": "hruza des",
+      "text": "tohle mohl byt web, je to jenom webview, je to uplne zbytecna aplikace",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-07T04:27:31-07:00",
+      "textNormalized": "tohle mohl byt web, je to jenom webview, je to uplne zbytecna aplikace",
+      "segments": [
+        "Ine"
+      ]
+    },
     {
       "id": "14878697239",
       "userName": "Roman Hloušek",
@@ -5604,8 +5651,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 351,
-    "extractedAt": "2026-12-08T16:29:22.280Z",
+    "totalReviewsExtracted": 354,
+    "extractedAt": "2026-12-09T18:46:11.874Z",
     "source": "app-store"
   }
 }
