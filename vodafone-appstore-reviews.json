@@ -1,17 +1,62 @@
 {
   "ratings": {
-    "score": 3.19033,
+    "score": 3.19072,
     "totalRatings": 2,
-    "totalReviews": 2690,
+    "totalReviews": 2695,
     "histogram": {
-      "1": 955,
+      "1": 957,
       "2": 200,
       "3": 127,
       "4": 194,
-      "5": 1214
+      "5": 1217
     }
   },
   "reviews": [
+    {
+      "id": "14899121656",
+      "userName": "George41259",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id1372893593",
+      "version": "3.23.0",
+      "score": 5,
+      "title": "Můj názor - George41259",
+      "text": "Děkuji za vaše služby, téměř dokonalé. \nZarazila mě jen tel.zpráva, že mě operátor nabízel vše co mám -balíček u Vodafonu o 660,-Kč levnější?!!!\n     Zdravím \n            Jiří Telenský-Karlovy Vary",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-11T03:32:48-07:00",
+      "textNormalized": "dekuji za vase sluzby, temer dokonale. \nzarazila me jen tel.zprava, ze me operator nabizel vse co mam -balicek u vodafonu o 660,-kc levnejsi?!!!\n     zdravim \n            jiri telensky-karlovy vary",
+      "segments": [
+        "Zakaznicka_podpora"
+      ]
+    },
+    {
+      "id": "14899036964",
+      "userName": "Spasitelko",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id148560387",
+      "version": "3.23.0",
+      "score": 1,
+      "title": "zbytecna aplikace",
+      "text": "udelal jsem aktualizaci a je to porad webview pomale, klidne to mohlo byt pres web, neni tam nic co musi byt v aplikaci, pokud tohle cte vyvojar napiste konkretni vec ktera se neda udelat pres web a musi mit tuto aplikaci",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-11T03:02:46-07:00",
+      "textNormalized": "udelal jsem aktualizaci a je to porad webview pomale, klidne to mohlo byt pres web, neni tam nic co musi byt v aplikaci, pokud tohle cte vyvojar napiste konkretni vec ktera se neda udelat pres web a musi mit tuto aplikaci",
+      "segments": [
+        "Obmezene_funkce"
+      ]
+    },
+    {
+      "id": "14898404424",
+      "userName": "poschodak",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id1154104320",
+      "version": "3.23.0",
+      "score": 1,
+      "title": "Hrůza",
+      "text": "Nejhorší aplikace co v telefonu mám. Porad jen nějaký aktualizace!",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-10T22:35:40-07:00",
+      "textNormalized": "nejhorsi aplikace co v telefonu mam. porad jen nejaky aktualizace!",
+      "segments": [
+        "Ine"
+      ]
+    },
     {
       "id": "14885876739",
       "userName": "Makra237",
@@ -5651,8 +5696,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 354,
-    "extractedAt": "2026-12-11T21:51:03.041Z",
+    "totalReviewsExtracted": 357,
+    "extractedAt": "2026-12-12T20:33:09.344Z",
     "source": "app-store"
   }
 }
