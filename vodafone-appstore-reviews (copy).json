@@ -4,14 +4,44 @@
     "totalRatings": 2,
     "totalReviews": 2700,
     "histogram": {
-      "1": 958,
-      "2": 201,
-      "3": 127,
+      "1": 959,
+      "2": 202,
+      "3": 128,
       "4": 194,
-      "5": 1220
+      "5": 1222
     }
   },
   "reviews": [
+    {
+      "id": "14915003373",
+      "userName": "Sojourn1331",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id583346182",
+      "version": "3.23.0",
+      "score": 3,
+      "title": "A long way to go still",
+      "text": "Possibly slight improvement from previous app, but still way to slow and with unreliable functionality. For such a big company with it's services based in communication and IT is is a terrible advertisement of it's incompetence.",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-14T23:35:06-07:00",
+      "textNormalized": "possibly slight improvement from previous app, but still way to slow and with unreliable functionality. for such a big company with it's services based in communication and it is is a terrible advertisement of it's incompetence.",
+      "segments": [
+        "Vykonnost"
+      ]
+    },
+    {
+      "id": "14913815656",
+      "userName": "Mikyner",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id1652359525",
+      "version": "3.23.0",
+      "score": 1,
+      "title": "RCS kde?",
+      "text": "Konec roku 2026 a RCS na iPhonu nikde. Celkem ostuda.",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-14T15:36:03-07:00",
+      "textNormalized": "konec roku 2026 a rcs na iphonu nikde. celkem ostuda.",
+      "segments": [
+        "Ine"
+      ]
+    },
     {
       "id": "14899121656",
       "userName": "George41259",
@@ -5696,8 +5726,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 357,
-    "extractedAt": "2026-12-16T00:59:49.281Z",
+    "totalReviewsExtracted": 359,
+    "extractedAt": "2026-12-16T15:53:43.916Z",
     "source": "app-store"
   }
 }

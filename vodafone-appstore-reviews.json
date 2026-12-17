@@ -1,17 +1,34 @@
 {
   "ratings": {
-    "score": 3.19148,
+    "score": 3.19269,
     "totalRatings": 2,
-    "totalReviews": 2700,
+    "totalReviews": 2709,
     "histogram": {
-      "1": 959,
+      "1": 960,
       "2": 202,
       "3": 128,
       "4": 194,
-      "5": 1222
+      "5": 1225
     }
   },
   "reviews": [
+    {
+      "id": "14918101234",
+      "userName": "K.paja",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id176826061",
+      "version": "3.23.0",
+      "score": 1,
+      "title": "Nejhorsi",
+      "text": "Nejhorsi nefunkcni. Zase nova aplikace a zase se nejde prihlasit. Nejhorsi co existuje je poridit si vodafone a zkusit se prihlasit na svuj ucet. Trva mi to uz pet let a jeste jsem se neprihlasil",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-15T16:45:12-07:00",
+      "textNormalized": "nejhorsi nefunkcni. zase nova aplikace a zase se nejde prihlasit. nejhorsi co existuje je poridit si vodafone a zkusit se prihlasit na svuj ucet. trva mi to uz pet let a jeste jsem se neprihlasil",
+      "segments": [
+        "Stabilita",
+        "Prihlaseni",
+        "Obmezene_funkce"
+      ]
+    },
     {
       "id": "14915003373",
       "userName": "Sojourn1331",
@@ -5726,8 +5743,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 359,
-    "extractedAt": "2026-12-16T15:53:43.916Z",
+    "totalReviewsExtracted": 360,
+    "extractedAt": "2026-12-17T11:32:32.454Z",
     "source": "app-store"
   }
 }
