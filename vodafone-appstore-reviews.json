@@ -1,10 +1,10 @@
 {
   "ratings": {
-    "score": 3.19336,
+    "score": 3.19255,
     "totalRatings": 2,
-    "totalReviews": 2710,
+    "totalReviews": 2711,
     "histogram": {
-      "1": 960,
+      "1": 961,
       "2": 202,
       "3": 128,
       "4": 194,
@@ -5744,7 +5744,7 @@
   ],
   "metadata": {
     "totalReviewsExtracted": 360,
-    "extractedAt": "2026-12-18T11:05:38.767Z",
+    "extractedAt": "2026-12-19T10:36:30.487Z",
     "source": "app-store"
   }
 }
