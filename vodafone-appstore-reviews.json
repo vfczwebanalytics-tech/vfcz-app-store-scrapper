@@ -1,17 +1,68 @@
 {
   "ratings": {
-    "score": 3.19013,
+    "score": 3.18918,
     "totalRatings": 2,
-    "totalReviews": 2714,
+    "totalReviews": 2717,
     "histogram": {
-      "1": 964,
+      "1": 966,
       "2": 202,
       "3": 128,
       "4": 194,
-      "5": 1226
+      "5": 1227
     }
   },
   "reviews": [
+    {
+      "id": "14934364763",
+      "userName": "K.paja",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id176826061",
+      "version": "3.23.0",
+      "score": 1,
+      "title": "Nejhorsi",
+      "text": "Nejhorsi nefunkcni. Zase nova aplikace a zase se nejde prihlasit. Nejhorsi co existuje je poridit si vodafone a zkusit se prihlasit na svuj ucet. Trva mi to uz pet let a jeste jsem se neprihlasil. Bohuzel operator funguje jenom od 8-17. Jelikoz delam jenom nocni je problem se trefit do teto doby. Mi o tuto dobu jsem se nedovolal. Po hodine cekani jsem to vzdy vzdal nebo spadl signal.",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-19T14:52:40-07:00",
+      "textNormalized": "nejhorsi nefunkcni. zase nova aplikace a zase se nejde prihlasit. nejhorsi co existuje je poridit si vodafone a zkusit se prihlasit na svuj ucet. trva mi to uz pet let a jeste jsem se neprihlasil. bohuzel operator funguje jenom od 8-17. jelikoz delam jenom nocni je problem se trefit do teto doby. mi o tuto dobu jsem se nedovolal. po hodine cekani jsem to vzdy vzdal nebo spadl signal.",
+      "segments": [
+        "Stabilita",
+        "Prihlaseni",
+        "Zakaznicka_podpora",
+        "Obmezene_funkce",
+        "Spokojenost"
+      ]
+    },
+    {
+      "id": "14928997875",
+      "userName": "🍾1262",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id465748844",
+      "version": "3.23.0",
+      "score": 1,
+      "title": "Absolutně nepoužitelné",
+      "text": "Nechápu že takováto společnost nedokáže zajistit normálně fungující aplikaci, děláte si skvělou reklamu, klobouk dolů 👌🏻",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-18T08:41:34-07:00",
+      "textNormalized": "nechapu ze takovato spolecnost nedokaze zajistit normalne fungujici aplikaci, delate si skvelou reklamu, klobouk dolu 👌🏻",
+      "segments": [
+        "Ine"
+      ]
+    },
+    {
+      "id": "14923362534",
+      "userName": "Анастейша_skrty",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id540512581",
+      "version": "3.23.0",
+      "score": 1,
+      "title": "Nefunguje",
+      "text": "Nefunguje aplikace uz rok. Potrebuji vymazat aplikace a stáhnout znovu, kdyz chci zaplatit, aby zacala fungovat",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-17T00:03:49-07:00",
+      "textNormalized": "nefunguje aplikace uz rok. potrebuji vymazat aplikace a stahnout znovu, kdyz chci zaplatit, aby zacala fungovat",
+      "segments": [
+        "Stabilita",
+        "Platba_a_vyuctovani",
+        "Spokojenost"
+      ]
+    },
     {
       "id": "14918101234",
       "userName": "K.paja",
@@ -5743,8 +5794,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 360,
-    "extractedAt": "2026-12-20T10:41:43.795Z",
+    "totalReviewsExtracted": 363,
+    "extractedAt": "2026-12-21T12:49:51.433Z",
     "source": "app-store"
   }
 }
