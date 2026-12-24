@@ -1,10 +1,10 @@
 {
   "ratings": {
-    "score": 3.18844,
+    "score": 3.18764,
     "totalRatings": 2,
-    "totalReviews": 2717,
+    "totalReviews": 2718,
     "histogram": {
-      "1": 966,
+      "1": 967,
       "2": 203,
       "3": 128,
       "4": 193,
@@ -12,6 +12,39 @@
     }
   },
   "reviews": [
+    {
+      "id": "14944601342",
+      "userName": "lichtak",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id1120687739",
+      "version": "3.23.0",
+      "score": 1,
+      "title": "Naprosto špatná aplikace",
+      "text": "Se službami nemám sebemenší problém ale ta aplikace je nehorázný zlo a továrna na nervy nefunguje jak má……..",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-22T03:44:43-07:00",
+      "textNormalized": "se sluzbami nemam sebemensi problem ale ta aplikace je nehorazny zlo a tovarna na nervy nefunguje jak ma……..",
+      "segments": [
+        "Stabilita",
+        "Spokojenost"
+      ]
+    },
+    {
+      "id": "14940770384",
+      "userName": "fishbucket7",
+      "userUrl": "https://itunes.apple.com/cz/reviews/id377481344",
+      "version": "3.23.0",
+      "score": 2,
+      "title": "Slowest operator app",
+      "text": "What is the point of making an app if every button opens the integrated browser that takes 5s to load a simple page that is often in a different language or doesn’t work ? Very annoying to use.\nConsumption metrics are also kinda confusing, at least in the english version.\nNot relevant to the app but the constant price increases for a country where data is one of the most expensive in Europe doesn’t help either…",
+      "url": "https://itunes.apple.com/cz/review?id=1621276337&type=Purple%20Software",
+      "updated": "2026-12-21T05:17:11-07:00",
+      "textNormalized": "what is the point of making an app if every button opens the integrated browser that takes 5s to load a simple page that is often in a different language or doesn’t work ? very annoying to use.\nconsumption metrics are also kinda confusing, at least in the english version.\nnot relevant to the app but the constant price increases for a country where data is one of the most expensive in europe doesn’t help either…",
+      "segments": [
+        "UI",
+        "Zakaznicka_podpora",
+        "Cena"
+      ]
+    },
     {
       "id": "14934364763",
       "userName": "K.paja",
@@ -5794,8 +5827,8 @@
     }
   ],
   "metadata": {
-    "totalReviewsExtracted": 363,
-    "extractedAt": "2026-12-23T12:06:28.948Z",
+    "totalReviewsExtracted": 365,
+    "extractedAt": "2026-12-24T12:15:43.150Z",
     "source": "app-store"
   }
 }
